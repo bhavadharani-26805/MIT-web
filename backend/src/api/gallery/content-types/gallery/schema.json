@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "galleries",
+  "info": {
+    "singularName": "gallery",
+    "pluralName": "galleries",
+    "displayName": "Gallery",
+    "description": "Image gallery categorized by section"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "section": {
+      "type": "enumeration",
+      "enum": [
+        "Campus",
+        "Events",
+        "Classes",
+        "Workshop",
+        "Sports",
+        "Other"
+      ],
+      "required": true
+    }
+  }
+}

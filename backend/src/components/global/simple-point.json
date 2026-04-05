@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_global_simple_points",
+  "info": {
+    "displayName": "SimplePoint",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "point": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

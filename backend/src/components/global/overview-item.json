@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_global_overview_items",
+  "info": {
+    "displayName": "OverviewItem",
+    "icon": "book"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    }
+  }
+}

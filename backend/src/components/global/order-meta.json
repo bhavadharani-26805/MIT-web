@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_global_order_metas",
+  "info": {
+    "displayName": "Order Meta",
+    "icon": "info-circle",
+    "description": "Metadata for official orders"
+  },
+  "options": {},
+  "attributes": {
+    "office": {
+      "type": "string"
+    },
+    "reference": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "sourceNote": {
+      "type": "text"
+    }
+  }
+}

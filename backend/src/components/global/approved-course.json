@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_global_approved_courses",
+  "info": {
+    "displayName": "Approved Course",
+    "icon": "book",
+    "description": "Approved course and intake details"
+  },
+  "options": {},
+  "attributes": {
+    "course": {
+      "type": "string",
+      "required": true
+    },
+    "intake2024": {
+      "type": "string"
+    },
+    "intake2025": {
+      "type": "string"
+    }
+  }
+}

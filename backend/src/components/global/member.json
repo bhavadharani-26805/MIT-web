@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_global_members",
+  "info": {
+    "displayName": "Member",
+    "icon": "user",
+    "description": "Committee member details"
+  },
+  "options": {},
+  "attributes": {
+    "sno": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "designation": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    }
+  }
+}
